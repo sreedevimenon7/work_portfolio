@@ -112,7 +112,7 @@ export default function PrototypeVisual({ type, videoUrl, showControls = false }
       return (
         <div className="relative h-44 w-full overflow-hidden rounded-xl bg-gradient-to-br from-violet-950 via-slate-900 to-slate-950 p-4 border border-violet-500/20">
           <div className="flex items-center justify-between mb-3">
-            <span className="font-mono text-[10px] text-violet-300">RELEASE MISSION CONTROL</span>
+            <span className="font-mono text-[10px] text-violet-300">RELEASE TRACKER</span>
             <span className="px-1.5 py-0.5 rounded bg-violet-500/20 text-[9px] font-mono text-violet-200">3 Active Tracks</span>
           </div>
           <div className="grid grid-cols-3 gap-2 mb-2.5">

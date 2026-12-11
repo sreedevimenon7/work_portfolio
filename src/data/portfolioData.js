@@ -147,7 +147,7 @@ export const prototypes = [
     problem:
       'Complex multi-track product launches suffer from fragmented status decks, inconsistent release metrics, and low executive visibility.',
     solution:
-      'Rapidly prototyped a full-stack web platform combining public-facing product storytelling with a PIN-gated Release Mission Control dashboard, side-by-side release comparisons, and shared UI component architecture.',
+      'Rapidly prototyped a full-stack web platform combining public-facing product storytelling with a PIN-gated release readiness dashboard, side-by-side release comparisons, and shared UI component architecture.',
     impact: 'Unified executive launch storytelling and operational release tracking in one place.',
     workflow: [
       'Executive overview of active product tracks',
