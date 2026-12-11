@@ -38,11 +38,6 @@ export const heroStats = [
     detail: 'Healthcare, E-Commerce & Enterprise Digital',
   },
   {
-    value: '12+',
-    label: 'Hands-On AI Prototypes Built',
-    detail: 'Agents, Vision LLMs, 3D & Spatial AI',
-  },
-  {
     value: '80%',
     label: 'Healthcare Agile Efficiency Gain',
     detail: 'Across 2,000+ nursing & Medicaid facilities',
@@ -258,19 +253,19 @@ export const experiences = [
   {
     id: 'gm-principal-pm',
     role: 'Principal Product Manager — Digital Products & AI Prototyping',
-    company: 'General Motors',
+    company: 'Global Automotive OEM',
     location: 'Austin, TX',
     period: 'Aug 2021 – Present',
     domain: 'Enterprise Digital & AI',
     summary:
-      'Leading global digital product strategy, cloud-scale telematics data platforms, D2C e-commerce, and executive AI prototyping initiatives.',
+      'Leading global digital product strategy, cloud-scale connected data platforms, D2C e-commerce, and executive AI prototyping initiatives.',
     metrics: ['+40% Brand Awareness', '+20% Engagement', '+15% CSAT', '1.5M msg/sec'],
     highlights: [
       'Advanced AI Practitioner: Hands-on builder using Cursor, ChatGPT, Claude, Microsoft Copilot, Glean, and Codex to rapidly prototype complex product solutions, AI agents, and automated workflows.',
       'Executive Product Strategy & Prototyping: Shaped and presented high-impact AI product opportunities to executive leadership, using working prototypes to validate concepts and translate emerging tech into business value.',
-      'Cloud-Based Big Data Infrastructure: Led strategic development of real-time telematics streaming at 1.5M messages/second using Kubernetes, Docker, Azure, Kafka, Spark, Cassandra, and Pulsar.',
+      'Cloud-Based Big Data Infrastructure: Led strategic development of real-time connected data streaming at 1.5M messages/second using Kubernetes, Docker, Azure, Kafka, Spark, Cassandra, and Pulsar.',
       'Global D2C E-Commerce Platform: Delivered mobile apps, mini-programs, and brand web experiences end-to-end from browsing to delivery, driving a 20% boost in engagement and 40% increase in brand awareness.',
-      'Global Salesforce CRM Rollout: Led strategic migration from Siebel to Salesforce CRM across global regions, improving operational efficiency and lifting customer satisfaction scores by 15%.',
+      'Global CRM Modernization: Led a global migration from a legacy lead-management platform to a modern cloud CRM, improving operational efficiency and lifting customer satisfaction scores by 15%.',
     ],
   },
   {

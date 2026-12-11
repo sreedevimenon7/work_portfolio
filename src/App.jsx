@@ -263,7 +263,7 @@ export default function App() {
             </h2>
             <p className="mt-2.5 text-slate-400 max-w-2xl">
               Equally at home modernizing regulated Healthcare &amp; Medicaid systems and scaling global D2C
-              e-commerce, cloud telematics, and AI product portfolios.
+              e-commerce, cloud connected-data platforms, and AI product portfolios.
             </p>
           </div>
 
